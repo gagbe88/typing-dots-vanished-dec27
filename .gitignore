@@ -1,0 +1,9 @@
+# program output (generated at runtime, never committed)
+/output/
+entry.txt
+entry.png
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
